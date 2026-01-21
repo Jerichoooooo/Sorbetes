@@ -1,0 +1,112 @@
+/* src/components/EmailConfirmation.css */
+
+/* --- RESET & GLOBAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.email-conf-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    color: #333;
+    overflow: hidden; 
+    background-color: #fff;
+}
+
+/* --- LEFT PANE --- */
+.left-pane {
+    height: 100vh;
+    flex: 0 0 auto; 
+    position: relative;
+    background-color: #000; 
+}
+
+.left-pane img {
+    height: 100%; 
+    width: auto;  
+    display: block; 
+    object-fit: cover;
+}
+
+/* --- RIGHT PANE --- */
+.right-pane {
+    flex: 1; 
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center vertically */
+    align-items: center;     /* Center horizontally */
+    padding: 40px;
+    text-align: center;
+    overflow-y: auto; 
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    max-width: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- SUCCESS ICON --- */
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border: 3px solid #28a745; /* Green Border */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: #28a745; 
+    font-size: 32px;
+}
+
+/* Typography */
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.description {
+    font-size: 14px;
+    color: #666;
+    font-weight: 400;
+    margin-bottom: 35px;
+    line-height: 1.5;
+}
+
+/* Continue Button */
+.btn-continue {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-continue:hover {
+    opacity: 0.9;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+    .email-conf-container { flex-direction: column; overflow: auto; }
+    .left-pane { display: none; }
+    .right-pane { width: 100%; height: 100vh; padding: 20px; }
+    h1 { font-size: 26px; }
+}

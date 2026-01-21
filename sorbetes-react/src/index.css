@@ -1,0 +1,23 @@
+/* src/index.css */
+
+/* 1. IMPORT GOOGLE FONT GLOBALLY */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* 2. APPLY FONT TO EVERYTHING */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif; /* Ito ang magic code */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sisiguraduhin nito na pati inputs at buttons ay Poppins din */
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

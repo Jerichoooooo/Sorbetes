@@ -1,0 +1,261 @@
+/* --- 1. IMPORT GOOGLE FONT --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- RESET & GLOBAL STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Container */
+.login-container {
+    height: 100vh;
+    width: 100%;
+    display: flex; 
+    overflow: hidden; 
+    background-color: #fff;
+    /* Ensure the container itself resets any global center alignment */
+    text-align: left; 
+}
+
+/* --- LEFT PANE (IMAGE) --- */
+.left-pane {
+    height: 100vh;
+    flex: 0 0 auto; 
+    position: relative;
+    background-color: #000; 
+}
+
+.left-pane img {
+    height: 100%; 
+    width: auto;  
+    display: block; 
+    object-fit: cover; 
+}
+
+/* --- RIGHT PANE (FORM) --- */
+.right-pane {
+    flex: 1; 
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 40px;
+    overflow-y: auto; 
+    
+    /* FIX: Force left alignment here to override App.css */
+    text-align: left !important; 
+    align-items: flex-start; /* Ensures flex children start from the left */
+}
+
+/* Top Right Navigation */
+.top-nav {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    font-size: 13px;
+    color: #666;
+    /* Navigation is usually on the right, so we keep this distinct */
+    text-align: right; 
+}
+
+.top-nav a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+/* Form Wrapper - The box containing the inputs */
+.form-wrapper {
+    max-width: 420px;
+    width: 100%;
+    /* 'margin: auto' centers the BOX horizontally/vertically, but we force text inside to be LEFT */
+    margin: auto; 
+    text-align: left !important;
+}
+
+/* Typography */
+h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 5px;
+    text-align: left; /* Explicitly align header to left */
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #777;
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-align: left; /* Explicitly align subtitle to left */
+}
+
+/* --- SOCIAL BUTTONS --- */
+.social-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #444;
+    transition: background 0.2s;
+}
+
+.social-btn:hover {
+    background-color: #f9f9f9;
+}
+
+.social-btn i {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.fa-google { color: #DB4437; } 
+.fa-facebook-f { color: #4267B2; } 
+
+/* Divider */
+.divider {
+    text-align: center !important; /* This text MUST remain centered */
+    margin: 20px 0;
+    font-size: 14px;
+    color: #aaa;
+    width: 100%;
+}
+
+/* --- INPUT FIELDS --- */
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+    width: 100%;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555;
+    text-align: left; /* Explicitly align labels to left */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #000;
+}
+
+.input-group input::placeholder {
+    color: #ccc;
+}
+
+/* Password Eye Icon */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    cursor: pointer;
+}
+
+/* --- UTILITY LINKS --- */
+.utility-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.utility-links a {
+    color: #999;
+    text-decoration: none;
+}
+
+.utility-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- SUBMIT BUTTON --- */
+.btn-login {
+    width: 100%;
+    padding: 16px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-login:hover {
+    opacity: 0.9;
+}
+
+/* --- FOOTER --- */
+.form-footer {
+    margin-top: 25px;
+    text-align: center !important; /* Keep footer centered */
+    font-size: 12px;
+    color: #999;
+    line-height: 1.6;
+    width: 100%;
+}
+
+.form-footer a {
+    color: #999;
+    text-decoration: underline;
+}
+
+.mobile-signup {
+    display: block;
+    margin-top: 10px;
+}
+
+.mobile-signup a {
+    color: #999;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* --- RESPONSIVE (Mobile) --- */
+@media (max-width: 900px) {
+    .login-container { flex-direction: column; overflow: auto;}
+    .left-pane { display: none; } 
+    .right-pane { width: 100%; padding: 20px; }
+    .top-nav { display: none; } 
+}

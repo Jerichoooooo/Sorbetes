@@ -1,0 +1,243 @@
+/* --- RESET & GLOBAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Container */
+.register-s3-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    color: #333;
+    overflow: hidden; 
+    background-color: #fff;
+}
+
+/* --- LEFT PANE (FIXED IMAGE) --- */
+.left-pane {
+    height: 100vh;
+    flex: 0 0 auto; 
+    position: relative;
+    background-color: #000; 
+}
+
+.left-pane img {
+    height: 100%; 
+    width: auto;  
+    display: block; 
+    object-fit: cover;
+}
+
+/* --- RIGHT PANE (FORM) --- */
+.right-pane {
+    flex: 1; 
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 60px;
+    overflow-y: auto; 
+}
+
+/* Header Area */
+.header-section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #888;
+    font-weight: 300;
+}
+
+/* --- PROGRESS STEPPER --- */
+.stepper-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    width: 80px;
+}
+
+.step-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    background-color: #fff;
+}
+
+.step-label {
+    font-size: 10px;
+    color: #aaa;
+    text-align: center;
+}
+
+/* Active Step Styles (Step 3) */
+.step-active .step-circle {
+    background-color: #000;
+    color: #fff;
+    border: 2px solid #000;
+}
+
+.step-active .step-label {
+    color: #000;
+    font-weight: 600;
+}
+
+/* Inactive Step Styles (Steps 1 & 2 are done) */
+.step-inactive .step-circle {
+    background-color: #ddd; 
+    color: #fff;
+    border: 2px solid #ddd;
+}
+
+/* Connecting Lines */
+.progress-line {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #eee;
+    z-index: 1;
+    margin: 0 40px;
+}
+
+/* --- FORM SECTION --- */
+.form-section {
+    border: 1px solid #eee;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.circle-number {
+    background: #000;
+    color: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.section-title h3 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.required-warning {
+    font-size: 11px;
+    color: #D4A017;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: 30px;
+}
+
+.form-desc {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-field:focus {
+    border-color: #000;
+}
+
+/* Password Eye Icon */
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Submit Button */
+.btn-start {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-start:hover {
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .register-s3-container { flex-direction: column; overflow: auto; }
+    .left-pane { display: none; }
+    .right-pane { width: 100%; padding: 20px; padding-top: 40px; }
+}
